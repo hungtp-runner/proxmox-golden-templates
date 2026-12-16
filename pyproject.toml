@@ -1,0 +1,6 @@
+[project]
+name = "proxmox-golden-templates"
+version = "0.1.0"
+description = "Offline image checks and guarded Ubuntu template preparation for Proxmox labs"
+requires-python = ">=3.10"
+dependencies = []
